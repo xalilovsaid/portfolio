@@ -31,9 +31,9 @@ export const profile = {
 export const contact = {
   email: 'saidxalilov2006@gmail.com',
   phone: '',                              // masalan: '+998 90 123 45 67'
-  github: 'https://github.com/',          // <-- GitHub profilingiz
-  linkedin: 'https://linkedin.com/in/',   // <-- LinkedIn profilingiz
-  telegram: 'https://t.me/',              // <-- Telegram username
+  github: 'https://github.com/xalilovsaid',
+  linkedin: 'https://www.linkedin.com/in/said-khalilov-115b962b2/',
+  telegram: 'https://t.me/caiid_1',
 }
 
 // Loyihalarning tilga bog'liq bo'lmagan qismi (havola, rasm, teg)
@@ -46,7 +46,7 @@ const projectsMeta = [
   },
   {
     id: 'campus-turkey',
-    tags: ['Wix', 'Web', 'Landing'],
+    tags: ['Wix', 'Web', 'Multi-page'],
     link: 'https://campustr.com',
     preview: 'https://campustr.com',   // kartada jonli bosh sahifa
     image: asset('/campustr.png'),
@@ -145,7 +145,7 @@ const i18n = {
         description:
           "Turkiyada o'qishni rejalashtirgan talabalar uchun ta'lim konsultatsiya platformasi. " +
           "Qabul, stipendiya, turar joy, viza va diplom tasdiqlash bo'yicha to'liq yordam.",
-        highlights: ["Xizmatlar va universitetlar bo'limlari", 'Talabalar uchun ariza/aloqa oqimi', 'Mobil-moslashuvchan dizayn'],
+        highlights: ["Ko'p sahifali sayt: xizmatlar, universitetlar va boshqa bo'limlar", 'Talabalar uchun ariza/aloqa oqimi', 'Mobil-moslashuvchan dizayn'],
       },
       newmath: {
         name: 'NEWMATH.UZ', category: 'Landing page', status: 'Jonli',
@@ -238,7 +238,7 @@ const i18n = {
         description:
           'An education consulting platform for students planning to study in Turkey. ' +
           'Full support with admissions, scholarships, accommodation, visas and diploma recognition.',
-        highlights: ['Services and universities sections', 'Application/contact flow for students', 'Mobile-responsive design'],
+        highlights: ['Multi-page website: services, universities and more', 'Application/contact flow for students', 'Mobile-responsive design'],
       },
       newmath: {
         name: 'NEWMATH.UZ', category: 'Landing page', status: 'Live',
@@ -331,7 +331,7 @@ const i18n = {
         description:
           "Türkiye'de okumayı planlayan öğrenciler için eğitim danışmanlık platformu. " +
           'Kabul, burs, konaklama, vize ve diploma denkliği konularında tam destek.',
-        highlights: ['Hizmetler ve üniversiteler bölümleri', 'Öğrenciler için başvuru/iletişim akışı', 'Mobil uyumlu tasarım'],
+        highlights: ['Çok sayfalı site: hizmetler, üniversiteler ve daha fazlası', 'Öğrenciler için başvuru/iletişim akışı', 'Mobil uyumlu tasarım'],
       },
       newmath: {
         name: 'NEWMATH.UZ', category: 'Açılış sayfası', status: 'Yayında',
@@ -424,7 +424,7 @@ const i18n = {
         description:
           'Платформа образовательного консалтинга для студентов, планирующих учёбу в Турции. ' +
           'Полная поддержка по поступлению, стипендиям, проживанию, визам и признанию дипломов.',
-        highlights: ['Разделы услуг и университетов', 'Поток заявок/контактов для студентов', 'Адаптивный мобильный дизайн'],
+        highlights: ['Многостраничный сайт: услуги, университеты и другие разделы', 'Поток заявок/контактов для студентов', 'Адаптивный мобильный дизайн'],
       },
       newmath: {
         name: 'NEWMATH.UZ', category: 'Лендинг', status: 'В сети',
