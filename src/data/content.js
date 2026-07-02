@@ -30,7 +30,7 @@ export const profile = {
 
 export const contact = {
   email: 'saidxalilov2006@gmail.com',
-  phone: '',                              // masalan: '+998 90 123 45 67'
+  phone: '+998 90 394 76 02',
   github: 'https://github.com/xalilovsaid',
   linkedin: 'https://www.linkedin.com/in/said-khalilov-115b962b2/',
   telegram: 'https://t.me/caiid_1',
